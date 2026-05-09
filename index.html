@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fabrics Trades Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 min-h-screen text-white font-sans">
+
+  <div class="max-w-7xl mx-auto p-6 space-y-8">
+
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+        <h1 class="text-5xl font-bold">Fabrics Trades Dashboard</h1>
+        <p class="text-slate-400 mt-2 text-lg">Content Production & Category Tracking</p>
+      </div>
+
+      <div class="bg-slate-800 border border-slate-700 rounded-3xl px-8 py-6 shadow-2xl text-center">
+        <p class="text-slate-400 text-sm">Overall Achievement</p>
+        <h2 class="text-5xl font-bold text-cyan-400">56%</h2>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-xl">
+        <p class="text-slate-400">Total Categories</p>
+        <h2 class="text-4xl font-bold mt-2">25</h2>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-xl">
+        <p class="text-slate-400">Completed</p>
+        <h2 class="text-4xl font-bold mt-2 text-green-400">14</h2>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-xl">
+        <p class="text-slate-400">Pending</p>
+        <h2 class="text-4xl font-bold mt-2 text-yellow-400">11</h2>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 shadow-xl">
+        <p class="text-slate-400">Video/Reels</p>
+        <h2 class="text-4xl font-bold mt-2 text-pink-400">5</h2>
+      </div>
+
+    </div>
+
+    <!-- Main Sections -->
+    <div class="flex justify-center mb-10">
+
+      <div class="bg-slate-900 border border-slate-700 rounded-full p-2 flex gap-4 shadow-2xl">
+
+        <button onclick="showCompany('fabrics')" id="fabricsBtn"
+          class="px-8 py-3 rounded-full bg-cyan-500 text-white font-semibold transition-all duration-300 shadow-lg">
+          Fabrics Trades
+        </button>
+
+        <button onclick="showCompany('home')" id="homeBtn"
+          class="px-8 py-3 rounded-full bg-slate-800 text-slate-300 font-semibold transition-all duration-300">
+          The Home Furnishings
+        </button>
+
+      </div>
+
+    </div>
+
+    <div id="fabricsSection" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- Fabrics Trades Posts -->
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 shadow-2xl">
+
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h2 class="text-3xl font-bold">Fabrics Trades Posts</h2>
+            <p class="text-slate-400 mt-1">Published Post Categories</p>
+          </div>
+
+          <div class="relative w-32 h-32">
+            <svg class="w-32 h-32 transform -rotate-90">
+              <circle cx="64" cy="64" r="52" stroke="#334155" stroke-width="12" fill="transparent"></circle>
+              <circle cx="64" cy="64" r="52" stroke="#22c55e" stroke-width="12" fill="transparent"
+                stroke-dasharray="327"
+                stroke-dashoffset="144"
+                stroke-linecap="round"></circle>
+            </svg>
+
+            <div class="absolute inset-0 flex items-center justify-center text-3xl font-bold text-green-400">
+              56%
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    <!-- HOME FURNISHINGS SECTION -->
+
+    <div id="homeSection" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- Home Furnishings Posts -->
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 shadow-2xl">
+
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h2 class="text-3xl font-bold">Home Furnishings Posts</h2>
+            <p class="text-slate-400 mt-1">Completed Furnishing Categories</p>
+          </div>
+
+          <div class="relative w-32 h-32">
+            <svg class="w-32 h-32 transform -rotate-90">
+              <circle cx="64" cy="64" r="52" stroke="#334155" stroke-width="12" fill="transparent"></circle>
+              <circle cx="64" cy="64" r="52" stroke="#38bdf8" stroke-width="12" fill="transparent"
+                stroke-dasharray="327"
+                stroke-dashoffset="190"
+                stroke-linecap="round"></circle>
+            </svg>
+
+            <div class="absolute inset-0 flex items-center justify-center text-3xl font-bold text-cyan-400">
+              42%
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          <div class="card">Carpets</div>
+          <div class="card">Curtains</div>
+          <div class="card">Upholstery Fabrics</div>
+
+        </div>
+
+        <div class="mt-8">
+          <h3 class="text-2xl font-bold text-yellow-400 mb-4">Pending Categories</h3>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="pending-card">Luxury Bedding</div>
+            <div class="pending-card">Designer Cushions</div>
+            <div class="pending-card">Premium Sofa Fabrics</div>
+            <div class="pending-card">Hotel Interior Furnishings</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Completed -->
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 shadow-2xl">
+
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h2 class="text-3xl font-bold">Completed Categories</h2>
+            <p class="text-slate-400 mt-1">Published Posts & Content</p>
+          </div>
+
+          <div class="relative w-32 h-32">
+            <svg class="w-32 h-32 transform -rotate-90">
+              <circle cx="64" cy="64" r="52" stroke="#334155" stroke-width="12" fill="transparent"></circle>
+              <circle cx="64" cy="64" r="52" stroke="#22c55e" stroke-width="12" fill="transparent"
+                stroke-dasharray="327"
+                stroke-dashoffset="144"
+                stroke-linecap="round"></circle>
+            </svg>
+
+            <div class="absolute inset-0 flex items-center justify-center text-3xl font-bold text-green-400">
+              56%
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          <div class="card">Printed Fabrics</div>
+          <div class="card">Knitted / Hosiery Fabrics</div>
+          <div class="card">Sports Wear Fabrics</div>
+          <div class="card">Shirting / Suiting Fabrics</div>
+          <div class="card">Denim Fabrics</div>
+          <div class="card">Greige Fabrics</div>
+          <div class="card">Jute Fabrics</div>
+          <div class="card">Pure Dyeable Fabrics</div>
+          <div class="card">Embroidery Work Fabrics</div>
+          <div class="card">Winter Fabrics</div>
+          <div class="card">Fashion / Boutique Fabrics</div>
+          <div class="card">Nets & Mesh Fabrics</div>
+          <div class="card">Banarasi Fabrics</div>
+          <div class="card">Laces Fabrics</div>
+
+        </div>
+      </div>
+
+      <!-- Pending -->
+      <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 shadow-2xl">
+
+        <div class="flex justify-between items-center mb-8">
+          <div>
+            <h2 class="text-3xl font-bold">Pending Categories</h2>
+            <p class="text-slate-400 mt-1">Upcoming Content Targets</p>
+          </div>
+
+          <div class="relative w-32 h-32">
+            <svg class="w-32 h-32 transform -rotate-90">
+              <circle cx="64" cy="64" r="52" stroke="#334155" stroke-width="12" fill="transparent"></circle>
+              <circle cx="64" cy="64" r="52" stroke="#eab308" stroke-width="12" fill="transparent"
+                stroke-dasharray="327"
+                stroke-dashoffset="180"
+                stroke-linecap="round"></circle>
+            </svg>
+
+            <div class="absolute inset-0 flex items-center justify-center text-3xl font-bold text-yellow-400">
+              44%
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+          <div class="pending-card">Silk Fabrics</div>
+          <div class="pending-card">Rayon Fabrics</div>
+          <div class="pending-card">Luxury Linen Collection</div>
+          <div class="pending-card">Velvet Collections</div>
+          <div class="pending-card">Cotton Printed Fabrics</div>
+          <div class="pending-card">Designer Saree Fabrics</div>
+          <div class="pending-card">Kids Wear Fabrics</div>
+          <div class="pending-card">Wedding Collection Fabrics</div>
+          <div class="pending-card">Luxury Upholstery Fabrics</div>
+          <div class="pending-card">Seasonal Trend Collections</div>
+          <div class="pending-card">Export Quality Fabrics</div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Pending & Completed Overview -->
+    <div class="bg-slate-900 border border-slate-700 rounded-3xl p-8 shadow-2xl mt-8">
+
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-10">
+        <div>
+          <h2 class="text-4xl font-bold">Content Progress Overview</h2>
+          <p class="text-slate-400 mt-2 text-lg">
+            Complete tracking of finished and pending categories
+          </p>
+        </div>
+
+        <div class="flex gap-4 flex-wrap">
+          <div class="bg-green-500/10 border border-green-500 px-6 py-4 rounded-2xl text-center">
+            <h3 class="text-green-400 text-3xl font-bold">14</h3>
+            <p class="text-slate-300">Completed</p>
+          </div>
+
+          <div class="bg-yellow-500/10 border border-yellow-500 px-6 py-4 rounded-2xl text-center">
+            <h3 class="text-yellow-400 text-3xl font-bold">11</h3>
+            <p class="text-slate-300">Pending</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- Completed -->
+        <div>
+          <h3 class="text-2xl font-bold text-green-400 mb-6">
+            Completed Categories
+          </h3>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+            <div class="card">Printed Fabrics</div>
+            <div class="card">Knitted / Hosiery Fabrics</div>
+            <div class="card">Sports Wear Fabrics</div>
+            <div class="card">Shirting / Suiting Fabrics</div>
+            <div class="card">Denim Fabrics</div>
+            <div class="card">Greige Fabrics</div>
+            <div class="card">Jute Fabrics</div>
+            <div class="card">Pure Dyeable Fabrics</div>
+            <div class="card">Embroidery Work Fabrics</div>
+            <div class="card">Winter Fabrics</div>
+            <div class="card">Fashion / Boutique Fabrics</div>
+            <div class="card">Nets & Mesh Fabrics</div>
+            <div class="card">Banarasi Fabrics</div>
+            <div class="card">Laces Fabrics</div>
+
+          </div>
+        </div>
+
+        <!-- Pending -->
+        <div>
+          <h3 class="text-2xl font-bold text-yellow-400 mb-6">
+            Pending Categories
+          </h3>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+            <div class="pending-card">Silk Fabrics</div>
+            <div class="pending-card">Rayon Fabrics</div>
+            <div class="pending-card">Luxury Linen Collection</div>
+            <div class="pending-card">Velvet Collections</div>
+            <div class="pending-card">Cotton Printed Fabrics</div>
+            <div class="pending-card">Designer Saree Fabrics</div>
+            <div class="pending-card">Kids Wear Fabrics</div>
+            <div class="pending-card">Wedding Collection Fabrics</div>
+            <div class="pending-card">Luxury Upholstery Fabrics</div>
+            <div class="pending-card">Seasonal Trend Collections</div>
+            <div class="pending-card">Export Quality Fabrics</div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+
+        <div class="video-card">
+          <h3>Sports Fabrics</h3>
+          <p>Video Complete</p>
+        </div>
+
+        <div class="video-card">
+          <h3>Sequin Fabrics</h3>
+          <p>Video Complete</p>
+        </div>
+
+        <div class="video-card">
+          <h3>Suiting Fabrics</h3>
+          <p>Video Complete</p>
+        </div>
+
+        <div class="video-card">
+          <h3>Printed Fabrics</h3>
+          <p>Reel Complete</p>
+        </div>
+
+        <div class="video-card">
+          <h3>Winter Fabrics</h3>
+          <p>Reel Complete</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <style>
+
+    * {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: radial-gradient(circle at top left, #0f172a, #020617);
+    }
+
+    h1, h2, h3 {
+      letter-spacing: -0.5px;
+    }
+
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: 20px;
+      border-radius: 28px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 90px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 220px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      background: #334155;
+    }
+
+    .pending-card {
+      background: #292524;
+      border: 1px solid #facc15;
+      padding: 18px;
+      border-radius: 20px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .pending-card:hover {
+      transform: translateY(-4px);
+      background: #44403c;
+    }
+
+    .video-card {
+      background: linear-gradient(to bottom right, #1e293b, #0f172a);
+      border: 1px solid #475569;
+      border-radius: 24px;
+      padding: 32px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .video-card:hover {
+      transform: scale(1.05);
+    }
+
+    .video-card h3 {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .video-card p {
+      color: #94a3b8;
+    }
+
+  </style>
+
+  <script>
+
+    function showCompany(company) {
+
+      const fabrics = document.getElementById('fabricsSection');
+      const home = document.getElementById('homeSection');
+
+      const fabricsBtn = document.getElementById('fabricsBtn');
+      const homeBtn = document.getElementById('homeBtn');
+
+      if (company === 'fabrics') {
+        fabrics.classList.remove('hidden');
+        home.classList.add('hidden');
+
+        fabricsBtn.classList.add('bg-cyan-500', 'text-white');
+        fabricsBtn.classList.remove('bg-slate-800', 'text-slate-300');
+
+        homeBtn.classList.remove('bg-cyan-500', 'text-white');
+        homeBtn.classList.add('bg-slate-800', 'text-slate-300');
+
+      } else {
+
+        home.classList.remove('hidden');
+        fabrics.classList.add('hidden');
+
+        homeBtn.classList.add('bg-cyan-500', 'text-white');
+        homeBtn.classList.remove('bg-slate-800', 'text-slate-300');
+
+        fabricsBtn.classList.remove('bg-cyan-500', 'text-white');
+        fabricsBtn.classList.add('bg-slate-800', 'text-slate-300');
+      }
+    }
+
+  </script>
+
+</body>
+</html>
